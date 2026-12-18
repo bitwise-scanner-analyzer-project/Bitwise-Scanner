@@ -1,0 +1,259 @@
+
+/* ===== GLOBAL DESIGN ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101B2D;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    padding: 22px 18px;
+    background: #1B2940;
+    border-bottom: 1px solid #30415B;
+}
+
+header h2 {
+    color: #20B879;
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #9AAAC0;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* ===== MAIN CONTENT ===== */
+
+main {
+    padding: 20px 16px;
+}
+
+/* ===== WELCOME SECTION ===== */
+
+.welcome {
+    background: linear-gradient(135deg, #1B2940, #243B50);
+    padding: 24px 18px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    border: 1px solid #344A62;
+}
+
+.tag {
+    color: #20B879;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.welcome h1 {
+    font-size: 26px;
+    margin-bottom: 9px;
+}
+
+.welcome p:last-child {
+    color: #AAB8CA;
+    font-size: 14px;
+}
+
+/* ===== DASHBOARD TOOLS ===== */
+
+.tools h2,
+#workspace h2 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.tool-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.tool-grid button {
+    background: #1B2940;
+    color: white;
+    border: 1px solid #30415B;
+    border-radius: 12px;
+    padding: 18px 12px;
+    text-align: left;
+    min-height: 105px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tool-grid button:active {
+    background: #243B50;
+    border-color: #20B879;
+}
+
+.tool-grid button span {
+    display: block;
+    color: #20B879;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* ===== WORKSPACE ===== */
+
+#workspace {
+    margin-top: 25px;
+    background: #1B2940;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #30415B;
+    min-height: 110px;
+}
+
+#workspace p {
+    color: #AAB8CA;
+    font-size: 14px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #72839A;
+    font-size: 11px;
+}
+
+/* ===== BACK BUTTON ===== */
+
+.back-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 22px;
+
+    background: #1B2940;
+    color: #FFFFFF;
+    border: 2px solid #20B879;
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.back-button span {
+    color: #20B879;
+    font-size: 20px;
+}
+
+.back-button .menu-label {
+    color: #8292A8;
+    font-size: 10px;
+}
+
+.back-button:active {
+    background: #243B50;
+    transform: scale(0.98);
+}
+
+/* ===== TOOL INTERFACE ===== */
+
+.tool-screen {
+    background: #1B2940;
+    padding: 25px 18px;
+    border-radius: 12px;
+    border: 1px solid #30415B;
+    min-height: 200px;
+}
+
+.tool-screen h2 {
+    margin-bottom: 18px;
+}
+
+.tool-screen p {
+    color: #AAB8CA;
+    margin-top: 12px;
+}
+
+/* ===== INPUT FIELD ===== */
+
+.tool-screen input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #40536D;
+    background: #101B2D;
+    color: white;
+    font-size: 16px;
+}
+
+/* ===== ACTION BUTTON ===== */
+
+.action-button {
+    width: 100%;
+    padding: 15px;
+    background: #20B879;
+    color: #101B2D;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.action-button:active {
+    background: #17A66C;
+}
+
+/* ===== RESULT DISPLAY ===== */
+
+.result-box {
+    margin-top: 22px;
+    padding: 18px;
+    background: #101B2D;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.result-box h3 {
+    color: #20B879;
+    font-size: 14px;
+    margin: 12px 0 8px;
+}
+
+.result-box p {
+    color: white;
+    font-size: 14px;
+}
+
+.binary-output {
+    font-family: monospace;
+    line-height: 2;
+    letter-spacing: 1px;
+}
+
+.tool-screen select {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #40536D;
+    background: #101B2D;
+    color: white;
+    font-size: 15px;
+}

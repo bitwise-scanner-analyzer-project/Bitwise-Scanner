@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BITWISE SCANNER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>◈ BITWISE SCANNER</h2>
+        <p>Binary Analysis System</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <p class="tag">SYSTEM ONLINE</p>
+            <h1>Bitwise Analysis</h1>
+            <p>Explore numbers at the binary level.</p>
+        </section>
+
+        <section class="tools">
+            <h2>Analysis Tools</h2>
+
+            <div class="tool-grid">
+                <button onclick="showTool('converter')">
+                    <span>01</span>
+                    Binary Converter
+                </button>
+
+                <button onclick="showTool('operations')">
+                    <span>02</span>
+                    Bitwise Operations
+                </button>
+
+                <button onclick="showTool('counter')">
+                    <span>03</span>
+                    Set Bit Counter
+                </button>
+
+                <button onclick="showTool('inspector')">
+                    <span>04</span>
+                    Bit Inspector
+                </button>
+
+                <button onclick="showTool('shift')">
+                    <span>05</span>
+                    Shift Operations
+                </button>
+            </div>
+        </section>
+
+        <section id="workspace">
+            <h2>Welcome!</h2>
+            <p>Select an analysis tool to get started.</p>
+        </section>
+    </main>
+
+    <footer>
+        BITWISE SCANNER © 2026
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
