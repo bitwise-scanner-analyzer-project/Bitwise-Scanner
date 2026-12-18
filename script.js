@@ -42,7 +42,7 @@ function showTool(tool) {
             <div class="tool-screen">
                 <h2>Enter Number</h2>
                 <input type="number" id="numberInput"
-                    placeholder="Enter decimal number"
+                    placeholder="Enter integer number"
                     min="0" max="${MAX_VALUE}">
 
                 <button class="action-button"
@@ -91,7 +91,7 @@ function showTool(tool) {
                 <h2>Enter Number</h2>
 
                 <input type="number" id="counterInput"
-                    placeholder="Enter decimal number"
+                    placeholder="Enter integer number"
                     min="0" max="${MAX_VALUE}">
 
                 <button class="action-button"
@@ -109,7 +109,7 @@ function showTool(tool) {
                 <h2>Enter Number</h2>
 
                 <input type="number" id="inspectNumber"
-                    placeholder="Enter decimal number"
+                    placeholder="Enter integer number"
                     min="0" max="${MAX_VALUE}">
 
                 <h2>Bit Position (0-31)</h2>
@@ -133,7 +133,7 @@ function showTool(tool) {
                 <h2>Enter Number</h2>
 
                 <input type="number" id="shiftNumber"
-                    placeholder="Enter decimal number"
+                    placeholder="Enter integer number"
                     min="0" max="${MAX_VALUE}">
 
                 <h2>Shift Positions (0-31)</h2>
