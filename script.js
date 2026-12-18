@@ -212,7 +212,7 @@ function binaryOutput(value) {
 
 async function calculateWithC(args) {
     const response = await fetch(
-        "http://127.0.0.1:3000/calculate",
+        "https://bitwise-scanner.onrender.com//calculate",
         {
             method: "POST",
             headers: {
